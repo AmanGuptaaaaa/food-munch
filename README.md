@@ -1,0 +1,1 @@
+# Food Munch project placeholder
